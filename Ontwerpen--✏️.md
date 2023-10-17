@@ -1,1 +1,1 @@
-Ik ga het huidige ontwerp namaken in 11ty. Het ontwerp is op deze website te zien: 
+Ik ga het ontwerp van de vorige sprint namaken in 11ty. Het ontwerp van SPATwater is op deze website te zien: https://spatwater.netlify.app/
