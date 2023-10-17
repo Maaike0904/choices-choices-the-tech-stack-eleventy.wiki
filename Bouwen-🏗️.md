@@ -2,7 +2,7 @@
 Ik heb de stappen gevolgd op de [Getting started](https://www.11ty.dev/docs/getting-started/) pagina op 11ty.dev. 
 
 ## 1 - Clone
-Ik heb de repository gecloned en geopend in Github desktop en VS code.
+Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy) gecloned en geopend in Github desktop en VS code.
 
 ## 2 - Install Eleventy
 ### Create package.json
