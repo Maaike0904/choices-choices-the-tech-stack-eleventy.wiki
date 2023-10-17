@@ -55,7 +55,8 @@ Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://githu
 <br><img width="1437" alt="Scherm­afbeelding 2023-10-17 om 15 00 40" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/09e54d6c-c773-40e1-85bb-cf41d7ed23bb">
 <br>Ik heb de _site file binnen mijn project erin gesleept. Dit is gelukt! Ik kreeg een bevestiging in mijn scherm:
 <img width="1435" alt="Scherm­afbeelding 2023-10-17 om 15 02 23" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/c1886e27-ba98-4ece-be8b-b6c124d78bf2">
-<br> 🌐 Hier is mijn [live site](https://heartfelt-frangollo-265f8e.netlify.app/) te zien.
+<br> 🌐 Hier is mijn [live site](https://heartfelt-frangollo-265f8e.netlify.app/) te zien. Helaas update hij niet automatisch als je iets via github hebt gepusht.. Misschien kan ik hier nog iets voor bedenken.
+
 
 ## 7 - Continue learning..
 <img width="740" alt="Scherm­afbeelding 2023-10-17 om 15 03 54" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/8712c709-06cb-4f22-afc1-267dd9cd8048">
