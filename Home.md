@@ -1,1 +1,1 @@
-* Analyseren
+* [Analyseren 👀](https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/wiki/Analyseren-%F0%9F%91%80)
