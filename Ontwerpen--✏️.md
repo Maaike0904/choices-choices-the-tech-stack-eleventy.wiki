@@ -1,0 +1,1 @@
+Ik ga het huidige ontwerp namaken in 11ty. Het ontwerp is op deze website te zien: 
