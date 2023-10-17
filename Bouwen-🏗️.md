@@ -60,6 +60,7 @@ Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://githu
 ## 7 - Continue learning..
 <img width="740" alt="Scherm­afbeelding 2023-10-17 om 15 03 54" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/8712c709-06cb-4f22-afc1-267dd9cd8048">
 <img width="646" alt="Scherm­afbeelding 2023-10-17 om 15 05 06" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/7a544b1a-92ce-4be7-8719-2856a2b0637c">
+Ik kan nu met deze vervolgstappen aan de slag.
 
 
 
