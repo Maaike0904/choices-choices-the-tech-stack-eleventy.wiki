@@ -11,7 +11,7 @@ Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://githu
 
 ### Installeer Eleventy
 <img width="734" alt="Scherm­afbeelding 2023-10-17 om 14 36 09" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/779d52d9-1a49-436e-9d32-91ce3a19ba04">
-<br>Ik heb 'npm install @11ty/eleventy --save-dev' in mijn terminal gerund. 
+<br>Ik heb `npm install @11ty/eleventy --save-dev` in mijn terminal gerund. 
 <br>
 <img width="792" alt="Scherm­afbeelding 2023-10-17 om 14 37 52" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/38860c07-20d2-4503-a707-625009ec04b6">
 <br>Er zijn een aantal dingen geïnstalleerd. Dit is terug te zien in je terminal
