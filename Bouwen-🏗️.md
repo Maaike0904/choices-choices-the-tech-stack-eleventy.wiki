@@ -7,7 +7,7 @@ Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://githu
 ## 2 - Install Eleventy
 ### Create package.json
 <img width="732" alt="Scherm­afbeelding 2023-10-17 om 14 32 52" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/8104c4af-b682-4326-adfe-b10eb3fea1a4">
-Met de `npm init -y` heb ik een `package.json` aangemaakt.
+<br>Met de <npm init -y> heb ik een `package.json` aangemaakt.
 
 ### Installeer Eleventy
 <img width="734" alt="Scherm­afbeelding 2023-10-17 om 14 36 09" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/779d52d9-1a49-436e-9d32-91ce3a19ba04">
