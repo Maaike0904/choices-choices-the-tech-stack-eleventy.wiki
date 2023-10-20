@@ -8,6 +8,9 @@ Ik heb een Lighthouse test gedaan op de huidige website van SPATwater, om dit la
 <img width="932" alt="Scherm­afbeelding 2023-10-20 om 14 57 52" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/a417e3cf-55fc-4bc9-ad86-8f8862f2484a">
 <img width="724" alt="Scherm­afbeelding 2023-10-20 om 14 58 36" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/e4d13ef6-5e7a-4710-b2c4-2f5149b6be81">
 <img width="721" alt="Scherm­afbeelding 2023-10-20 om 14 58 48" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/678cc6ba-c14c-4bc0-b094-50341936dd91">
+* Je kunt je afbeeldingen beter comprimeren in WebP of AVIF, dit zorgt voor een snellere download.
+* Geef afbeeldingen weer met de juiste grootte om mobiele gegevens te besparen en de laadtijd te verbeteren.
+* Bronnen blokkeren de eerste laag van uw pagina. Overweeg om nodige JS/CSS inline te leveren en alle niet-nodige JS/stijlen uit te stellen
 
 ### Accessibility
 <img width="795" alt="Scherm­afbeelding 2023-10-20 om 14 59 11" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/2aed36be-a3e9-483d-b80b-5890fec388f4">
