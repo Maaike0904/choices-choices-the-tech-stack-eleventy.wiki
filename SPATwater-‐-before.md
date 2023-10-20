@@ -1,5 +1,5 @@
 # Lighthouse test
-Ik heb een Lighthouse test gedaan op de huidige website van SPATwater
+Ik heb een Lighthouse test gedaan op de huidige website van SPATwater, om dit later te kunnen vergelijken met mijn versie in Eleventy.
 
 ## Algemene score
 <img width="1144" alt="Scherm­afbeelding 2023-10-20 om 14 57 34" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/1d31017d-5a86-4e35-b9f1-5cf1bc857acf">
