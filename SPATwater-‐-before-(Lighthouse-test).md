@@ -21,6 +21,7 @@ Ik heb een Lighthouse test gedaan op de huidige website van SPATwater, om dit la
 
 ### SEO
 <img width="553" alt="Scherm­afbeelding 2023-10-20 om 15 02 24" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/2056bb38-3ecb-4d0c-a6ba-003f4598c5c9">
+* Images hebben geen "alt" Attribuut
 
 ### Progressive Web App
 <img width="553" alt="Scherm­afbeelding 2023-10-20 om 15 03 18" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/104ac773-61c4-4eed-9c29-e0995c55310a">
