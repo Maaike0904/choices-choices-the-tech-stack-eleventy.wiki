@@ -64,6 +64,12 @@ Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://githu
 Ik kan nu met deze vervolgstappen aan de slag.
 
 # Alt attribuut
+Mees (de opdrachtgever van SPATwater) heeft aangegeven dat hij de website graag hoog wilt laten scoren op het gebied van SEO. Hier heeft goede code ook invloed op.
+
+Om te testen hoe hoog de huidige website scoort op het gebied van SEO heb ik de site door de Ligthouse test gehaald. Uit deze test bleek een score van 92. Dit is best hoog, maar het kan nog beter.
+
+De test gaf aan dat dit verbeterd kan worden als je ALT-attributen gebruikt bij je images. Deze informatie heb ik bewust mee genomen naar deze sprint.
+
 
 Bron: https://dev.to/stephencweiss/markdown-image-titles-and-alt-text-5fi1
 
