@@ -63,7 +63,9 @@ Ik heb de repository van [choices-choices-the-tech-stack-eleventy](https://githu
 <img width="646" alt="Scherm­afbeelding 2023-10-17 om 15 05 06" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/7a544b1a-92ce-4be7-8719-2856a2b0637c">
 Ik kan nu met deze vervolgstappen aan de slag.
 
+# Alt attribuut
 
+Bron: https://dev.to/stephencweiss/markdown-image-titles-and-alt-text-5fi1
 
 
 
