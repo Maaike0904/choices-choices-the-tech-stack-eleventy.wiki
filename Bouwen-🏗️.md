@@ -70,9 +70,14 @@ Om te testen hoe hoog de huidige website scoort op het gebied van SEO heb ik de 
 
 De test gaf aan dat dit verbeterd kan worden als je ALT-attributen gebruikt bij je images. Deze informatie heb ik bewust mee genomen naar deze sprint.
 
-![klimaatadaptatie image](images/Untitled4.png)
-
+[![klimaatadaptatie image](images/Untitled4.png)](https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/blob/eca3724d629847ffb0c30e272b0df5bc0a18a346/src/index.md?plain=1#L23)
 Bron: https://dev.to/stephencweiss/markdown-image-titles-and-alt-text-5fi1
+
+Mijn bron geeft aan dat de code binnen de geblokte haakjes je alt tag is. Dit heb ik dus een duidelijke naam gegeven die gaat over de afbeelding.
+
+<img width="672" alt="Scherm­afbeelding 2023-11-01 om 15 26 56" src="https://github.com/Maaike0904/choices-choices-the-tech-stack-eleventy/assets/112861144/a79e19cf-c43b-44f6-8368-2749d0034e59">
+
+Je zou ook een titel aan een afbeelding kunnen geven door de volgende haakjes te gebruiken "". Dit heb ik niet gedaan
 
 
 
