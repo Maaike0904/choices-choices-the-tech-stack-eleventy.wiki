@@ -70,6 +70,7 @@ Om te testen hoe hoog de huidige website scoort op het gebied van SEO heb ik de 
 
 De test gaf aan dat dit verbeterd kan worden als je ALT-attributen gebruikt bij je images. Deze informatie heb ik bewust mee genomen naar deze sprint.
 
+![klimaatadaptatie image](images/Untitled4.png)
 
 Bron: https://dev.to/stephencweiss/markdown-image-titles-and-alt-text-5fi1
 
